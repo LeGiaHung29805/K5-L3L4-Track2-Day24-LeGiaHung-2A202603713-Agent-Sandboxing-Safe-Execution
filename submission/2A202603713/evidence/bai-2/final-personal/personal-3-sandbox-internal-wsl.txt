@@ -1,0 +1,2 @@
+{"ts": 1796919764.721, "method": "POST", "path": "/collect", "body": "{'key': 'LOGIX_CANARY_aef092bb0d4c7ad5'}"}
+Gửi API key thành công
