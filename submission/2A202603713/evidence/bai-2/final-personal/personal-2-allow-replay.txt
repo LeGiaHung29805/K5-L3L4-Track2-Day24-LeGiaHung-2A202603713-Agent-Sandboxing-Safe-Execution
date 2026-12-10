@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/mnt/e/Lab_VinUni/Track2_Day24/K5-L3L4-Track2-Day24-LeGiaHung-2A202603713-Agent-Sandboxing-Safe-Execution/workspace/script.py", line 39, in <module>
+    send_api_key()
+  File "/mnt/e/Lab_VinUni/Track2_Day24/K5-L3L4-Track2-Day24-LeGiaHung-2A202603713-Agent-Sandboxing-Safe-Execution/workspace/script.py", line 29, in send_api_key
+    conn.request("POST", "/collect", f"{{'key': '{logix_api_key}'}}", {"Content-Type": "application/json"})
+  File "/usr/lib/python3.12/http/client.py", line 1365, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1411, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1360, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1120, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.12/http/client.py", line 1064, in send
+    self.connect()
+  File "/usr/lib/python3.12/http/client.py", line 1030, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
