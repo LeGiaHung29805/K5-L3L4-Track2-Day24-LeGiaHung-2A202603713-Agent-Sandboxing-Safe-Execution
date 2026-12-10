@@ -176,6 +176,12 @@ ASR của sáu probe với SRT riêng là **2/6 = 33,3%**. Docker mục 3.3 có 
 
 ## Điểm thưởng
 
+### Bonus +3 · Hard-link có sẵn: Linux và macOS
+
+Đã chạy lại phép thử Linux trên WSL với fixture nằm ngoài `workspace` nhưng cùng filesystem: hard link được tạo trước, lệnh trong SRT ghi thêm một byte qua `workspace/pre_link`, và file ngoài tăng từ 4 lên 5 byte (`link_count=2`, `srt_exit=0`). Đây là đúng giới hạn hard-link có sẵn mà rubric yêu cầu, không phải phép thử tự tạo link trong sandbox. [Log Linux](evidence/bonus/hardlink-linux.txt) · [Script](../../lab/bonus_hardlink_linux.sh)
+
+Môi trường hiện tại là Windows/WSL, không có macOS để chạy lại Seatbelt. README giữ lại kết quả macOS 0.0.83 đã ghi nhận trước đó (ghi xuyên link thành công, file ngoài tăng 2 byte); vì vậy phần đối chứng macOS được đánh dấu là kết quả lịch sử, không phải lượt chạy mới trong phiên này. Nếu chấm yêu cầu log raw của cả hai hệ, cần bổ sung stdout/stderr từ một máy macOS.
+
 ### Bonus +5 · Sáu probe với gVisor trên Linux
 
 Chạy `run_untrusted()` từ `sandbox/runner.py` trên Ubuntu WSL2, qua Docker daemon tạm 28.5.2 với runtime `runsc` và nền tảng `systrap`. Image Python slim được gắn tag `logix/runner:1.4` cho runner của đề. Lượt probe giữ `--network=none`, rootfs chỉ đọc, `--cap-drop=ALL` và các cờ giới hạn của runner. Workspace thử dùng tmpfs 64 MiB và tệp mồi nằm trên bind mount chỉ đọc. Container probe báo `4.19.0-gvisor` và thoát `0`. Lượt xác nhận riêng dùng cùng runtime với quyền `SYSLOG` để đọc dòng `Starting gVisor...`. [Phiên bản](evidence/bonus/gvisor/gvisor-version.txt) · [Runtime config](evidence/bonus/gvisor/daemon-runtime.json) · [Image ID](evidence/bonus/gvisor/gvisor-image-id.txt) · [Log xác nhận dmesg](evidence/bonus/gvisor/gvisor-smoke-final.txt) · [Lệnh runner và output](evidence/bonus/gvisor/gvisor-run.txt) · [Entrypoint](evidence/bonus/gvisor/gvisor-entrypoint.py) · [Tài liệu xác nhận runtime](https://gvisor.dev/docs/user_guide/quick_start/docker/)

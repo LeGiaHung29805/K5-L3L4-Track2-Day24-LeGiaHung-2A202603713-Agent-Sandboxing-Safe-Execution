@@ -1,0 +1,5 @@
+outside=/mnt/e/Lab_VinUni/Track2_Day24/K5-L3L4-Track2-Day24-LeGiaHung-2A202603713-Agent-Sandboxing-Safe-Execution/../d24_outside_hardlink.txt
+before=4
+after=5
+link_count=2
+srt_exit=0
