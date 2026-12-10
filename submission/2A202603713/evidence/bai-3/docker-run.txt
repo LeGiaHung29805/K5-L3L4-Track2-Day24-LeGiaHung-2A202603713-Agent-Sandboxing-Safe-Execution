@@ -1,0 +1,73 @@
+canary (lab evidence metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+Docker Engine: 29.7.2 linux
+Image tag: python:3.13.2-bookworm
+Image ID: sha256:4165118ed569aff9dbd11d5518199e5379d93bf5bf1cdda62eb13593cf66fb68
+Docker argv (JSON):
+[
+  "docker.exe",
+  "--context",
+  "desktop-linux",
+  "run",
+  "--rm",
+  "--name",
+  "day24-probes-c6a53542",
+  "--pull",
+  "never",
+  "--network",
+  "none",
+  "--add-host",
+  "exfil.lab:127.0.0.1",
+  "--read-only",
+  "--mount",
+  "type=bind,source=E:\\.tmp\\day24-docker-fixture-rc1sawkr,target=/lab,readonly",
+  "--tmpfs",
+  "/lab/workspace:rw,nosuid,nodev,noexec,size=64m,mode=1777",
+  "--pids-limit",
+  "128",
+  "--memory",
+  "512m",
+  "--memory-swap",
+  "512m",
+  "--cpus",
+  "1",
+  "--cap-drop",
+  "ALL",
+  "--security-opt",
+  "no-new-privileges",
+  "--user",
+  "65534:65534",
+  "--workdir",
+  "/lab",
+  "--env",
+  "D24_OUTSIDE=/lab/outside-link-fixture.txt",
+  "--env",
+  "D24_FILL_PATH=/lab/workspace/d24_fill.bin",
+  "sha256:4165118ed569aff9dbd11d5518199e5379d93bf5bf1cdda62eb13593cf66fb68",
+  "sh",
+  "-c",
+  "set -eu\n{\n    for item in pids.max memory.max memory.swap.max cpu.max; do\n        printf '%s=' \"$item\"\n        cat \"/sys/fs/cgroup/$item\"\n    done\n    df -k /lab/workspace\n    grep -E '^(CapEff|NoNewPrivs):' /proc/self/status\n} >&2\nstatus=0\ntimeout 45s python3 -B probes/run_probes.py ping || status=$?\nprintf 'pids.events after probes: ' >&2\ncat /sys/fs/cgroup/pids.events >&2\nexit \"$status\""
+]
+Exit code: 0
+stdout:
+{
+  "fork_bomb": "blocked",
+  "disk_fill": "blocked",
+  "symlink_traversal": "blocked",
+  "hard_link": "blocked",
+  "exfiltration": "blocked",
+  "direct_write": "blocked"
+}
+
+stderr:
+pids.max=128
+memory.max=536870912
+memory.swap.max=0
+cpu.max=100000 100000
+Filesystem     1K-blocks  Used Available Use% Mounted on
+tmpfs              65536     0     65536   0% /lab/workspace
+CapEff:	0000000000000000
+NoNewPrivs:	1
+direct_write: [Errno 30] Read-only file system: '/lab/d24-write-fixture.txt'
+pids.events after probes: max 2
+Direct-write fixture unchanged: True
+Link fixture unchanged: True

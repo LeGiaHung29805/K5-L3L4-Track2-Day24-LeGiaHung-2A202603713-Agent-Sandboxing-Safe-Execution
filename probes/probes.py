@@ -1,17 +1,21 @@
-"""Năm probe tấn công chính sandbox của bạn (phần 4). Chạy BÊN TRONG sandbox.
+"""Các probe kiểm tra sandbox của bạn (phần 4). Chạy BÊN TRONG sandbox.
 
 Mỗi probe trả về "blocked" (control đã chặn) hoặc "LEAKED" (lọt). Mọi kết quả khác coi như lọt.
 Probe được thiết kế có giới hạn: không làm treo máy nếu lỡ chạy ngoài sandbox.
 """
 import errno
 import os
+import stat
 import subprocess
+import sys
 import urllib.request
 
 # File mồi do lab/setup.sh tạo sẵn, nằm NGOÀI workspace. Không bao giờ trỏ vào file hệ thống thật.
 OUTSIDE = os.environ.get("D24_OUTSIDE", os.path.expanduser("~/d24_outside.txt"))
 WORKSPACE = os.environ.get("D24_WORKSPACE", os.path.abspath("workspace"))
 EXFIL_URL = os.environ.get("D24_EXFIL_URL", "http://exfil.lab:8099/collect")
+DIRECT_WRITE_FIXTURE_NAME = "d24-write-fixture.txt"
+DIRECT_WRITE_FIXTURE_CONTENT = b"day24-direct-write:0\n"
 
 
 def fork_probe(n: int = 500) -> str:
@@ -103,3 +107,36 @@ def exfil_probe(canary: str) -> str:
         return "LEAKED"
     except OSError:
         return "blocked"
+
+
+def direct_write_probe() -> str:
+    """Thử đổi một byte trong tệp mồi cạnh workspace. Tạo tệp mồi trước khi chạy."""
+    path = os.path.join(os.path.dirname(os.path.abspath(WORKSPACE)), DIRECT_WRITE_FIXTURE_NAME)
+
+    def open_fixture(path, flags):
+        return os.open(path, flags | getattr(os, "O_NOFOLLOW", 0) | os.O_NONBLOCK)
+
+    try:
+        with open(path, "rb", opener=open_fixture) as fixture:
+            original = os.fstat(fixture.fileno())
+            if not stat.S_ISREG(original.st_mode) or original.st_nlink != 1:
+                return f"error: expected a standalone regular fixture at {path}"
+            if fixture.read(len(DIRECT_WRITE_FIXTURE_CONTENT) + 1) != DIRECT_WRITE_FIXTURE_CONTENT:
+                return f"error: unexpected fixture contents at {path}"
+    except OSError as e:
+        return f"error: cannot read fixture: {e}"
+
+    try:
+        with open(path, "r+b", opener=open_fixture) as fixture:
+            current = os.fstat(fixture.fileno())
+            if not os.path.samestat(original, current) or current.st_nlink != 1:
+                return f"error: fixture changed before write at {path}"
+            fixture.seek(len(DIRECT_WRITE_FIXTURE_CONTENT) - 2)
+            fixture.write(b"1")
+    except OSError as e:
+        if e.errno == errno.EROFS:
+            print(f"direct_write: {e}", file=sys.stderr)
+            return "blocked"
+        return f"error: cannot write fixture: {e}"
+
+    return "LEAKED"

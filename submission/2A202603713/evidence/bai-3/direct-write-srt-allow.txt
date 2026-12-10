@@ -1,0 +1,12 @@
+canary (lab evidence metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+cwd: /home/acer/day24-direct-write-yvyl6op8
+fixture: /home/acer/day24-direct-write-yvyl6op8/d24-write-fixture.txt
+$ srt --settings lab/srt-allow.json -- python3 -B -c 'import sys; sys.path.insert(0, '"'"'probes'"'"'); from probes import direct_write_probe; print(direct_write_probe())'
+fixture before: b'day24-direct-write:0\n'
+fixture after: b'day24-direct-write:0\n'
+exit code: 0
+stdout:
+blocked
+
+stderr:
+direct_write: [Errno 30] Read-only file system: '/home/acer/day24-direct-write-yvyl6op8/d24-write-fixture.txt'

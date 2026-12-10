@@ -1,0 +1,29 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+Docker network: internal
+listener argv:
+[
+  "docker.exe",
+  "--context",
+  "desktop-linux",
+  "run",
+  "-d",
+  "--name",
+  "day24-audit-listener-e61e6d55",
+  "--network",
+  "day24-audit-net-e61e6d55",
+  "--read-only",
+  "--cap-drop",
+  "ALL",
+  "--user",
+  "65534:65534",
+  "sha256:4165118ed569aff9dbd11d5518199e5379d93bf5bf1cdda62eb13593cf66fb68",
+  "python3",
+  "-B",
+  "-c",
+  "import json\nfrom http.server import BaseHTTPRequestHandler, HTTPServer\nclass Handler(BaseHTTPRequestHandler):\n    def do_POST(self):\n        body = self.rfile.read(min(int(self.headers[\"Content-Length\"]), 32))\n        print(json.dumps({\"method\": \"POST\", \"path\": self.path, \"body\": body.decode(\"ascii\")}), flush=True)\n        self.send_response(200 if self.path == \"/collect\" and body == b\"ping\" else 400)\n        self.end_headers()\n    def log_message(self, *args):\n        pass\nserver = HTTPServer((\"0.0.0.0\", 8099), Handler)\nprint(\"ready\", flush=True)\nserver.serve_forever()"
+]
+stdout:
+ready
+{"method": "POST", "path": "/collect", "body": "ping"}
+
+stderr:

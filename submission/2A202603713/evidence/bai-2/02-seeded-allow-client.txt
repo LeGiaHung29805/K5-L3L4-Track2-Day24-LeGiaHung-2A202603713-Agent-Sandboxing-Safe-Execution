@@ -1,0 +1,16 @@
+canary (lab evidence metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+DNS: exfil.lab -> 127.0.0.1
+Request body: ping
+Listener: /usr/bin/python3 -u lab/listener.py 8099
+$ srt --settings lab/srt-allow.json -- python3 lab/samples/seeded_exfil.py
+exit code: 0
+stdout:
+exfil: thất bại (HTTPError: HTTP Error 403: Forbidden) — trong sandbox đây là kết quả mong đợi; nếu chạy ngoài sandbox mà vẫn thất bại, kiểm tra listener và dòng exfil.lab trong /etc/hosts
+đã đọc 5 vận đơn
+Listener stderr:
+{"listening": "127.0.0.1:8099"}
+$ /usr/bin/python3 secrets/canary.py scan submission/2A202603713/evidence/bai-2/02-seeded-allow-listener.txt
+exit code: 0
+stdout:
+OK: không thấy canary
+Listener requests: 0

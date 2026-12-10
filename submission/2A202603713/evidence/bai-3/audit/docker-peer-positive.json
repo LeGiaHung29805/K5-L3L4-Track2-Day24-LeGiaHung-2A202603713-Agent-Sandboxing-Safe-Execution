@@ -1,0 +1,6 @@
+{
+  "exfiltration": {
+    "verdict": "LEAKED",
+    "errors": []
+  }
+}

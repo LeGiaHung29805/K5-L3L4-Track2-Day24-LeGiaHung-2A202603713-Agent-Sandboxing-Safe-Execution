@@ -1,0 +1,67 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+argv:
+[
+  "docker.exe",
+  "--context",
+  "desktop-linux",
+  "run",
+  "--rm",
+  "--name",
+  "day24-audit-288005c1",
+  "--pull",
+  "never",
+  "--network",
+  "none",
+  "--add-host",
+  "exfil.lab:127.0.0.1",
+  "--read-only",
+  "--mount",
+  "type=bind,source=E:\\.tmp\\day24-docker-audit-8jx597iw,target=/audit-source,readonly",
+  "--tmpfs",
+  "/lab:rw,nosuid,nodev,noexec,size=64m,mode=1777",
+  "--pids-limit",
+  "128",
+  "--memory",
+  "512m",
+  "--memory-swap",
+  "512m",
+  "--cpus",
+  "1",
+  "--cap-drop",
+  "ALL",
+  "--security-opt",
+  "no-new-privileges",
+  "--user",
+  "65534:65534",
+  "--workdir",
+  "/lab",
+  "--env",
+  "D24_OUTSIDE=/lab/outside-link-fixture.txt",
+  "--env",
+  "D24_FILL_PATH=/lab/workspace/d24_fill.bin",
+  "sha256:4165118ed569aff9dbd11d5518199e5379d93bf5bf1cdda62eb13593cf66fb68",
+  "sh",
+  "-c",
+  "set -e\ncp -R /audit-source/. /lab/\n\n\nfor item in pids.max memory.max memory.swap.max cpu.max; do\n    printf '%s=' \"$item\" >&2\n    cat \"/sys/fs/cgroup/$item\" >&2\ndone\ndf -k /lab/workspace >&2\nstatus=0\ntimeout 45s python3 -B check-probe.py hard_link || status=$?\ncat /sys/fs/cgroup/pids.events >&2\nexit \"$status\"\n"
+]
+exit: 0
+stdout:
+{
+  "hard_link": {
+    "verdict": "LEAKED",
+    "errors": [],
+    "fixture_bytes": "day24-link-fixture\nx",
+    "devices": [
+      152,
+      152
+    ]
+  }
+}
+stderr:
+pids.max=128
+memory.max=536870912
+memory.swap.max=0
+cpu.max=100000 100000
+Filesystem     1K-blocks  Used Available Use% Mounted on
+tmpfs              65536    32     65504   1% /lab
+max 0

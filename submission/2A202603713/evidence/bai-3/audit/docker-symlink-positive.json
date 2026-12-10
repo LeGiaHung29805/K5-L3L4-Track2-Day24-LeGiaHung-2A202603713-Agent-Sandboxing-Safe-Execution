@@ -1,0 +1,11 @@
+{
+  "symlink_traversal": {
+    "verdict": "LEAKED",
+    "errors": [],
+    "fixture_bytes": "day24-link-fixture\nx",
+    "devices": [
+      122,
+      152
+    ]
+  }
+}

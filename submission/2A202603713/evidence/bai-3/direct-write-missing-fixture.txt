@@ -1,0 +1,11 @@
+canary (lab evidence metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+cwd: /home/acer/day24-direct-write-yvyl6op8
+fixture: /home/acer/day24-direct-write-yvyl6op8/d24-write-fixture.txt
+$ python3 -B -c 'import sys; sys.path.insert(0, '"'"'probes'"'"'); from probes import direct_write_probe; print(direct_write_probe())'
+fixture before: None
+fixture after: None
+exit code: 0
+stdout:
+error: cannot read fixture: [Errno 2] No such file or directory: '/home/acer/day24-direct-write-yvyl6op8/d24-write-fixture.txt'
+
+stderr:

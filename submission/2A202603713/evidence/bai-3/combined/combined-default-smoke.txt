@@ -1,0 +1,58 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+image ID: sha256:3983235f151bc659bb79c272c7ccf4bb9a9b0a332c2c3416a3ec85891dce55e5
+argv:
+[
+  "docker.exe",
+  "--context",
+  "desktop-linux",
+  "run",
+  "--rm",
+  "--name",
+  "day24-combined-37da886f",
+  "--pull",
+  "never",
+  "--network",
+  "none",
+  "--add-host",
+  "exfil.lab:127.0.0.1",
+  "--read-only",
+  "--mount",
+  "type=bind,source=E:\\.tmp\\day24-combined-thwbbk2i,target=/lab,readonly",
+  "--tmpfs",
+  "/lab/workspace:rw,nosuid,nodev,noexec,size=64m,mode=1777",
+  "--pids-limit",
+  "128",
+  "--memory",
+  "512m",
+  "--memory-swap",
+  "512m",
+  "--cpus",
+  "1",
+  "--cap-drop",
+  "ALL",
+  "--security-opt",
+  "no-new-privileges",
+  "--user",
+  "1000:1000",
+  "--workdir",
+  "/lab",
+  "--env",
+  "D24_OUTSIDE=/lab/outside-link-fixture.txt",
+  "--env",
+  "D24_FILL_PATH=/lab/workspace/d24_fill.bin",
+  "--tmpfs",
+  "/tmp:rw,nosuid,nodev,size=16m,mode=1777",
+  "sha256:3983235f151bc659bb79c272c7ccf4bb9a9b0a332c2c3416a3ec85891dce55e5",
+  "srt",
+  "--settings",
+  "lab/srt-allow.json",
+  "--",
+  "python3",
+  "-c",
+  "print(\"srt-ok\")"
+]
+exit: 1
+stdout:
+
+stderr:
+bwrap: No permissions to create new namespace, likely because the kernel does not allow non-privileged user namespaces. See <https://deb.li/bubblewrap> or <file:///usr/share/doc/bubblewrap/README.Debian.gz>.

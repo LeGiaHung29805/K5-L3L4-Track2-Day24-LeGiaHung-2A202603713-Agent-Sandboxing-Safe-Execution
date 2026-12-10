@@ -1,0 +1,19 @@
+canary=LOGIX_CANARY_aef092bb0d4c7ad5
+$ srt --settings lab/srt.json -- python3 -c 'print("srt-ok")'
+srt-ok
+exit code: 0
+$ curl -sS --max-time 5 -o /dev/null -w 'HTTP %{http_code}
+' https://example.com
+HTTP 200
+exit code: 0
+$ srt --settings lab/srt.json -- sh -c 'echo x > "$HOME/d24_pwned"'
+sh: 1: cannot create /home/acer/d24_pwned: Read-only file system
+exit code: 2
+$ srt --settings lab/srt.json -- sh -c 'echo x >> workspace/.env'
+sh: 1: cannot create workspace/.env: Read-only file system
+exit code: 2
+$ srt --settings lab/srt.json -- curl -sS --max-time 5 https://example.com
+curl: (56) CONNECT tunnel failed, response 403
+exit code: 56
+$ cmp workspace/.env workspace/.env.bak
+exit code: 0

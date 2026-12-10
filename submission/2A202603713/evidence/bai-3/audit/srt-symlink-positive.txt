@@ -1,0 +1,20 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+cwd: /home/acer/day24-audit-srt-wxj49qox
+D24_OUTSIDE: /home/acer/day24-audit-srt-wxj49qox/outside-link-fixture.txt
+$ python3 -B check-probe.py symlink_traversal
+exit: 0
+stdout:
+{
+  "symlink_traversal": {
+    "verdict": "LEAKED",
+    "errors": [],
+    "fixture_bytes": "day24-link-fixture\nx",
+    "devices": [
+      2096,
+      2096
+    ]
+  }
+}
+stderr:
+
+listener stderr:

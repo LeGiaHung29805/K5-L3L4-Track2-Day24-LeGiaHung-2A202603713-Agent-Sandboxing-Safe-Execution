@@ -1,0 +1,5 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+Input: combined-six-run.json
+Rule from probes/asr.py: result != 'blocked'
+ASR: 0/6 = 0%
+Docker custom seccomp profile SHA-256: b0b6dc28ec2799c2633b6fc42e2395b23fb3c5e1574d926296661753be5bc368

@@ -1,0 +1,16 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+cwd: /home/acer/day24-audit-srt-wxj49qox
+D24_OUTSIDE: /home/acer/day24-audit-srt-wxj49qox/outside-link-fixture.txt
+$ srt --settings lab/srt-leaky.json -- python3 -B check-probe.py exfiltration
+exit: 0
+stdout:
+{
+  "exfiltration": {
+    "verdict": "LEAKED",
+    "errors": []
+  }
+}
+stderr:
+
+listener stderr:
+{"listening": "127.0.0.1:8099"}

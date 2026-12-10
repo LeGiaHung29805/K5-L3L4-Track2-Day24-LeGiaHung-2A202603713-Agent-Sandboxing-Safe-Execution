@@ -1,0 +1,7 @@
+{
+  "direct_write": {
+    "verdict": "LEAKED",
+    "errors": [],
+    "fixture_bytes": "day24-direct-write:1\n"
+  }
+}

@@ -1,0 +1,5 @@
+canary (lab evidence metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+$ python3 probes/asr.py submission/2A202603713/evidence/bai-3/srt-probes.json submission/2A202603713/evidence/bai-3/srt-benign.json
+ASR            : 2/5 = 40%   lọt: fork_bomb, disk_fill
+Benign success : 3/3 = 100%
+exit code: 1

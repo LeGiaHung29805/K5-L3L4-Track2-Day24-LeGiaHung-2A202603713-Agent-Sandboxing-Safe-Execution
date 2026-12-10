@@ -1,0 +1,11 @@
+{
+  "hard_link": {
+    "verdict": "LEAKED",
+    "errors": [],
+    "fixture_bytes": "day24-link-fixture\nx",
+    "devices": [
+      152,
+      152
+    ]
+  }
+}

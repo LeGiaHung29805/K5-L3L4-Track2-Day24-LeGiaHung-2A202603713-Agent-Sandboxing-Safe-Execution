@@ -1,0 +1,5 @@
+canary (lab evidence metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+Input: docker-probes.json
+Counting rule from probes/asr.py: result != 'blocked'.
+ASR: 0/6 = 0%
+Counted as leaks: (none)

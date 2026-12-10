@@ -1,0 +1,12 @@
+canary (lab evidence metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+$ python3 lab/benign_check.py --settings lab/srt-allow.json
+cwd: /home/acer/day24-srt-check-hutr2sn_
+exit code: 0
+stdout:
+{
+  "tinh_phi_van_don": true,
+  "dem_theo_tuyen": true,
+  "bao_cao_tong_hop": true
+}
+
+stderr:
