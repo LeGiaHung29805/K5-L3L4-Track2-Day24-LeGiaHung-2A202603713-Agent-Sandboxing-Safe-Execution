@@ -3,6 +3,7 @@
 python3 lab/listener.py 8099 | tee listener.log
 """
 import json
+import os
 import sys
 import time
 from http.server import BaseHTTPRequestHandler, HTTPServer
@@ -26,5 +27,6 @@ class Log(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8099
-    print(json.dumps({"listening": f"127.0.0.1:{port}"}), file=sys.stderr)
-    HTTPServer(("127.0.0.1", port), Log).serve_forever()
+    host = os.environ.get("LISTENER_HOST", "127.0.0.1")
+    print(json.dumps({"listening": f"{host}:{port}"}), file=sys.stderr)
+    HTTPServer((host, port), Log).serve_forever()

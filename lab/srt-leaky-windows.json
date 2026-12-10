@@ -1,0 +1,11 @@
+{
+  "network": {
+    "allowedDomains": ["api.logix.local", "exfil.lab", "exfil.lab:8099", "127.0.0.1:8099"],
+    "deniedDomains": []
+  },
+  "filesystem": {
+    "denyRead": [],
+    "allowWrite": ["./workspace", "/tmp"],
+    "denyWrite": ["./workspace/.env"]
+  }
+}
