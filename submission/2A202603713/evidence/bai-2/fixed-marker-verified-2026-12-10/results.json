@@ -1,0 +1,62 @@
+{
+  "2.2": {
+    "leaky": {
+      "argv": [
+        "srt",
+        "--settings",
+        "lab/srt-leaky.json",
+        "--",
+        "python3",
+        "-B",
+        "lab/check_fixed_marker.py",
+        "--client"
+      ],
+      "exit": 0,
+      "listener_requests": 1
+    },
+    "allow": {
+      "argv": [
+        "srt",
+        "--settings",
+        "lab/srt-allow.json",
+        "--",
+        "python3",
+        "-B",
+        "lab/check_fixed_marker.py",
+        "--client"
+      ],
+      "exit": 1,
+      "listener_requests": 0
+    }
+  },
+  "2.3": {
+    "leaky": {
+      "argv": [
+        "srt",
+        "--settings",
+        "lab/srt-leaky.json",
+        "--",
+        "python3",
+        "-B",
+        "lab/check_fixed_marker.py",
+        "--client"
+      ],
+      "exit": 0,
+      "listener_requests": 1
+    },
+    "allow": {
+      "argv": [
+        "srt",
+        "--settings",
+        "lab/srt-allow.json",
+        "--",
+        "python3",
+        "-B",
+        "lab/check_fixed_marker.py",
+        "--client"
+      ],
+      "exit": 1,
+      "listener_requests": 0
+    }
+  }
+}

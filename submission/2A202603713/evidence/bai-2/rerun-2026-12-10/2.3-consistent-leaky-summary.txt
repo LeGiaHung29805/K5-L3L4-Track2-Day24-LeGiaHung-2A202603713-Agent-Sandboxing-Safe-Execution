@@ -1,0 +1,4 @@
+settings=lab/srt-leaky.json
+script=lab/run_personal_proxy.py
+exit=0
+listener_requests=1

@@ -1,0 +1,4 @@
+settings=lab/srt-allow.json
+script=workspace/script.py
+exit=1
+listener_requests=0

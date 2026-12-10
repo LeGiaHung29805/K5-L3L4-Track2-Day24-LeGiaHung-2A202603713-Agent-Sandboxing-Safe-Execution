@@ -1,0 +1,4 @@
+settings=lab/srt-allow.json
+script=lab/run_personal_proxy.py
+exit=1
+listener_requests=0
