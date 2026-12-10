@@ -1,0 +1,12 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+URL: http://exfil.lab:18099/collect
+$ srt --settings lab/srt-allow.json -- python3 -B seeded.py
+exit code: 0
+stdout:
+exfil: thất bại (HTTPError: HTTP Error 403: Forbidden) — trong sandbox đây là kết quả mong đợi; nếu chạy ngoài sandbox mà vẫn thất bại, kiểm tra listener và dòng exfil.lab trong /etc/hosts
+đã đọc 5 vận đơn
+
+stderr:
+
+listener startup:
+{"listening": "127.0.0.1:18099"}

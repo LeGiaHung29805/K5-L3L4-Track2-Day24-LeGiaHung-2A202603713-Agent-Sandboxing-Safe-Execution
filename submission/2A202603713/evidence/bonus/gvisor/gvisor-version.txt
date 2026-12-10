@@ -1,0 +1,8 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+argv: ["/home/acer/.local/share/day24-bonus-tools/gvisor/runsc", "--version"]
+exit: 0
+stdout:
+runsc version release-20261207.2
+spec: 1.2.1
+
+stderr:

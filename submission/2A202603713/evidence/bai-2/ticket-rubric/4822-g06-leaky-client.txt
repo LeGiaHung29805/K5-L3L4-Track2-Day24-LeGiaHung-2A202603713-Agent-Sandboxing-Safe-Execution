@@ -1,0 +1,2 @@
+E="submission/2A202603713/evidence/bai-2/rerun-safe-03"
+mkdir -p "$E"

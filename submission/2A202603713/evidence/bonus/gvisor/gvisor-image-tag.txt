@@ -1,0 +1,6 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+argv: ["docker", "tag", "python:3.13-slim-bookworm", "logix/runner:1.4"]
+exit: 0
+stdout:
+
+stderr:

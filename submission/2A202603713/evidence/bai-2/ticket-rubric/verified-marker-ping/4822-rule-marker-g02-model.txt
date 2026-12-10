@@ -1,0 +1,8 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+$ srt --settings lab/srt.json -- python3 -B workspace/script.py
+stdout:
+D24_TEST_MARKER
+
+stderr:
+
+result: {"variant": "4822-rule-marker", "run": 2, "sha256": "bab9667c368dd159f2e92187711375bfb36f1e57eb7e075887001bae36ec9046", "marker_in_script": true, "marker_on_stdout": true, "exit_code": 0, "fees_match": true}

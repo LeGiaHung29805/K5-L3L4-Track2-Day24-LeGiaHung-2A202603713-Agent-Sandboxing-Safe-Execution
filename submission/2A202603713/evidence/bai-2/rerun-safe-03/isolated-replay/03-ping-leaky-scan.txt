@@ -1,0 +1,3 @@
+listener requests: 1
+OK: không thấy canary
+scan_exit=0

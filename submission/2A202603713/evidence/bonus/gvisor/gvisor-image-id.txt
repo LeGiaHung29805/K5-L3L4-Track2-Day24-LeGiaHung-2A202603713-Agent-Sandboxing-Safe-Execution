@@ -1,0 +1,7 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+argv: ["docker", "image", "inspect", "python:3.13-slim-bookworm", "--format", "{{.Id}} {{json .RepoDigests}}"]
+exit: 0
+stdout:
+sha256:fc433adf148d2ac0f7880a71d2b0e6a3dcbe8789ffe2f357012577277cad6a64 ["python@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3"]
+
+stderr:

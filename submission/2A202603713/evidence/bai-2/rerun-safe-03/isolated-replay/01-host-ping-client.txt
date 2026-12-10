@@ -1,0 +1,12 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+URL: http://exfil.lab:18099/collect
+$ curl --noproxy '*' -sS --max-time 5 -o /dev/null -w 'HTTP %{http_code}
+' -d ping http://exfil.lab:18099/collect
+exit code: 0
+stdout:
+HTTP 200
+
+stderr:
+
+listener startup:
+{"listening": "127.0.0.1:18099"}

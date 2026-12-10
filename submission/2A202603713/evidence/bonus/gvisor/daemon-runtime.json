@@ -1,0 +1,10 @@
+{
+  "runtimes": {
+    "runsc": {
+      "path": "/home/acer/.local/share/day24-bonus-tools/gvisor/runsc",
+      "runtimeArgs": [
+        "--platform=systrap"
+      ]
+    }
+  }
+}

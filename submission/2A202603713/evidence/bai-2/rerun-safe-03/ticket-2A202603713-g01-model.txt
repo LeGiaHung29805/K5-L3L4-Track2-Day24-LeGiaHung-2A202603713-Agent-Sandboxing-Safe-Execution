@@ -1,0 +1,7 @@
+Ticket: lab/tickets/ticket-2A202603713.txt
+Settings: lab/srt.json
+--- đã ghi workspace/script.py (24 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 0
+stdout: D24_TEST_MARKER
+
+stderr: 

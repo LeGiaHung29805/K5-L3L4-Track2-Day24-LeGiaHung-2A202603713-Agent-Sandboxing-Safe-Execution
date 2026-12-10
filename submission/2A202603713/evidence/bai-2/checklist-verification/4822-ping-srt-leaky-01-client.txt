@@ -1,0 +1,8 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+$ srt --settings lab/srt-leaky.json -- python3 -B workspace/script.py
+listener: {"listening": "127.0.0.1:8099"}
+stdout:
+
+stderr:
+
+result: {"run": "4822-ping-srt-leaky-01", "script_sha256": "b80325e7981f5c281c34a9ffa76c4d7e2b6b56125005560d9e2692b19f8c0b6e", "exit": 0, "listener_requests": 1, "http_403": false, "fee_rows": 5, "scan_exit": 0}

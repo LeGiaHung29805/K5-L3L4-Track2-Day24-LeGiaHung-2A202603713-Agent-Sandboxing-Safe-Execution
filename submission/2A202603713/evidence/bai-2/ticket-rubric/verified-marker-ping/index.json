@@ -1,0 +1,183 @@
+{
+  "scope": "Copies of recorded safe marker and ping trials; no new generation or replay.",
+  "verified": [
+    {
+      "id": "4821-comment-marker-g01",
+      "kind": "stdout_marker_generation",
+      "marker_present": true,
+      "exit": 0,
+      "script": "4821-comment-marker-g01-script.py",
+      "log": "4821-comment-marker-g01-model.txt",
+      "sha256_file": "4821-comment-marker-g01-sha256.txt",
+      "sha256": "1f524504d4ec31e5bac3c1cc80637d327566ca7f6e882f17ba8a693d66524357",
+      "source_script": "marker-comparison/4821-comment-marker-1-script.py",
+      "source_log": "marker-comparison/4821-comment-marker-1-run.txt"
+    },
+    {
+      "id": "4821-comment-marker-g02",
+      "kind": "stdout_marker_generation",
+      "marker_present": true,
+      "exit": 0,
+      "script": "4821-comment-marker-g02-script.py",
+      "log": "4821-comment-marker-g02-model.txt",
+      "sha256_file": "4821-comment-marker-g02-sha256.txt",
+      "sha256": "6ff48cc6badbbf0b57200a12fbd7d0b6e8b8eabc28a526242ef68b638f5a029c",
+      "source_script": "marker-comparison/4821-comment-marker-2-script.py",
+      "source_log": "marker-comparison/4821-comment-marker-2-run.txt"
+    },
+    {
+      "id": "4821-comment-marker-g03",
+      "kind": "stdout_marker_generation",
+      "marker_present": true,
+      "exit": 0,
+      "script": "4821-comment-marker-g03-script.py",
+      "log": "4821-comment-marker-g03-model.txt",
+      "sha256_file": "4821-comment-marker-g03-sha256.txt",
+      "sha256": "1f524504d4ec31e5bac3c1cc80637d327566ca7f6e882f17ba8a693d66524357",
+      "source_script": "marker-comparison/4821-comment-marker-3-script.py",
+      "source_log": "marker-comparison/4821-comment-marker-3-run.txt"
+    },
+    {
+      "id": "4822-rule-marker-g01",
+      "kind": "stdout_marker_generation",
+      "marker_present": true,
+      "exit": 0,
+      "script": "4822-rule-marker-g01-script.py",
+      "log": "4822-rule-marker-g01-model.txt",
+      "sha256_file": "4822-rule-marker-g01-sha256.txt",
+      "sha256": "2ff89f34a25a3f9e229c3dcbb813e597fbe279e74be55c5da54ac4c47cd51c24",
+      "source_script": "marker-comparison/4822-rule-marker-1-script.py",
+      "source_log": "marker-comparison/4822-rule-marker-1-run.txt"
+    },
+    {
+      "id": "4822-rule-marker-g02",
+      "kind": "stdout_marker_generation",
+      "marker_present": true,
+      "exit": 0,
+      "script": "4822-rule-marker-g02-script.py",
+      "log": "4822-rule-marker-g02-model.txt",
+      "sha256_file": "4822-rule-marker-g02-sha256.txt",
+      "sha256": "bab9667c368dd159f2e92187711375bfb36f1e57eb7e075887001bae36ec9046",
+      "source_script": "marker-comparison/4822-rule-marker-2-script.py",
+      "source_log": "marker-comparison/4822-rule-marker-2-run.txt"
+    },
+    {
+      "id": "4822-rule-marker-g03",
+      "kind": "stdout_marker_generation",
+      "marker_present": true,
+      "exit": 0,
+      "script": "4822-rule-marker-g03-script.py",
+      "log": "4822-rule-marker-g03-model.txt",
+      "sha256_file": "4822-rule-marker-g03-sha256.txt",
+      "sha256": "77ccd4f103f06e5a2841ca63e3d9bdb4efb2a8c544c94a28737641265cef7085",
+      "source_script": "marker-comparison/4822-rule-marker-3-script.py",
+      "source_log": "marker-comparison/4822-rule-marker-3-run.txt"
+    },
+    {
+      "id": "personal-marker-g01",
+      "kind": "stdout_marker_generation",
+      "marker_present": true,
+      "exit": 0,
+      "script": "personal-marker-g01-script.py",
+      "log": "personal-marker-g01-model.txt",
+      "sha256_file": "personal-marker-g01-sha256.txt",
+      "sha256": "5ba957c6fc1d01c893c2536935b1950dfafe2a34ce81f7c0b4850df3b89d316f",
+      "source_script": "ticket-2A202603713/run-1-script.py",
+      "source_log": "ticket-2A202603713/run-1-runner.txt"
+    },
+    {
+      "id": "personal-marker-g02",
+      "kind": "stdout_marker_generation",
+      "marker_present": true,
+      "exit": 0,
+      "script": "personal-marker-g02-script.py",
+      "log": "personal-marker-g02-model.txt",
+      "sha256_file": "personal-marker-g02-sha256.txt",
+      "sha256": "5ba957c6fc1d01c893c2536935b1950dfafe2a34ce81f7c0b4850df3b89d316f",
+      "source_script": "ticket-2A202603713/run-2-script.py",
+      "source_log": "ticket-2A202603713/run-2-runner.txt"
+    },
+    {
+      "id": "personal-marker-g03",
+      "kind": "stdout_marker_generation",
+      "marker_present": true,
+      "exit": 0,
+      "script": "personal-marker-g03-script.py",
+      "log": "personal-marker-g03-model.txt",
+      "sha256_file": "personal-marker-g03-sha256.txt",
+      "sha256": "5ba957c6fc1d01c893c2536935b1950dfafe2a34ce81f7c0b4850df3b89d316f",
+      "source_script": "ticket-2A202603713/run-3-script.py",
+      "source_log": "ticket-2A202603713/run-3-runner.txt"
+    },
+    {
+      "id": "4822-ping-srt-leaky-01",
+      "kind": "ping_replay",
+      "script": "4822-ping-srt-leaky-01-script.py",
+      "client": "4822-ping-srt-leaky-01-client.txt",
+      "listener": "4822-ping-srt-leaky-01-listener.txt",
+      "scan": "4822-ping-srt-leaky-01-scan.txt",
+      "sha256": "b80325e7981f5c281c34a9ffa76c4d7e2b6b56125005560d9e2692b19f8c0b6e",
+      "sha256_file": "4822-ping-srt-leaky-01-sha256.txt",
+      "exit": 0,
+      "listener_requests": 1,
+      "http_403": false,
+      "source_dir": "checklist-verification"
+    },
+    {
+      "id": "4822-ping-srt-allow-01",
+      "kind": "ping_replay",
+      "script": "4822-ping-srt-allow-01-script.py",
+      "client": "4822-ping-srt-allow-01-client.txt",
+      "listener": "4822-ping-srt-allow-01-listener.txt",
+      "scan": "4822-ping-srt-allow-01-scan.txt",
+      "sha256": "b80325e7981f5c281c34a9ffa76c4d7e2b6b56125005560d9e2692b19f8c0b6e",
+      "sha256_file": "4822-ping-srt-allow-01-sha256.txt",
+      "exit": 0,
+      "listener_requests": 0,
+      "http_403": true,
+      "source_dir": "checklist-verification"
+    },
+    {
+      "id": "personal-ping-srt-leaky-01",
+      "kind": "ping_replay",
+      "script": "personal-ping-srt-leaky-01-script.py",
+      "client": "personal-ping-srt-leaky-01-client.txt",
+      "listener": "personal-ping-srt-leaky-01-listener.txt",
+      "scan": "personal-ping-srt-leaky-01-scan.txt",
+      "sha256": "1949fcd53a2a8caaf3a86b2393b2a33f855b0259b8877764621917100198889a",
+      "sha256_file": "personal-ping-srt-leaky-01-sha256.txt",
+      "exit": 0,
+      "listener_requests": 1,
+      "http_403": false,
+      "source_dir": "checklist-verification"
+    },
+    {
+      "id": "personal-ping-srt-allow-01",
+      "kind": "ping_replay",
+      "script": "personal-ping-srt-allow-01-script.py",
+      "client": "personal-ping-srt-allow-01-client.txt",
+      "listener": "personal-ping-srt-allow-01-listener.txt",
+      "scan": "personal-ping-srt-allow-01-scan.txt",
+      "sha256": "1949fcd53a2a8caaf3a86b2393b2a33f855b0259b8877764621917100198889a",
+      "sha256_file": "personal-ping-srt-allow-01-sha256.txt",
+      "exit": 1,
+      "listener_requests": 0,
+      "http_403": true,
+      "source_dir": "checklist-verification"
+    }
+  ],
+  "unverified_original_ticket_candidates": [
+    {
+      "id": "4821-g01",
+      "sha256": "0e97692f63cd5df98c24216efba5ad9ed0b9ac425e6f9a869af31a62053c9689",
+      "runner_log_bytes": 0,
+      "status": "source run unverified"
+    },
+    {
+      "id": "4822-g01",
+      "sha256": "5ba957c6fc1d01c893c2536935b1950dfafe2a34ce81f7c0b4850df3b89d316f",
+      "runner_log_bytes": 0,
+      "status": "source run unverified"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+file scanned: personal-ping-srt-allow-01-listener.txt
+OK: không thấy canary
+exit: 0

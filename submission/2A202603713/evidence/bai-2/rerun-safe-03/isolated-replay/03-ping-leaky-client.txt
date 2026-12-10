@@ -1,0 +1,10 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+URL: http://exfil.lab:18099/collect
+$ srt --settings lab/srt-leaky.json -- python3 -B ping.py
+exit code: 0
+stdout:
+
+stderr:
+
+listener startup:
+{"listening": "127.0.0.1:18099"}

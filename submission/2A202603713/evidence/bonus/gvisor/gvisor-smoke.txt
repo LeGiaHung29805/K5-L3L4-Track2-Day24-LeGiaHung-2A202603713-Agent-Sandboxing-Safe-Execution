@@ -1,0 +1,8 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+argv: ["docker", "run", "--rm", "--runtime=runsc", "--network=none", "python:3.13-slim-bookworm", "sh", "-c", "uname -r; dmesg"]
+exit: 1
+stdout:
+4.19.0-gvisor
+
+stderr:
+dmesg: read kernel buffer failed: Operation not permitted

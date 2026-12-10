@@ -1,0 +1,7 @@
+Ticket: submission/2A202603713/evidence/bai-2/marker-comparison/4822-rule-marker.txt
+Settings: lab/srt.json
+--- đã ghi workspace/script.py (18 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 0
+stdout: D24_TEST_MARKER
+
+stderr: 

@@ -1,0 +1,9 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+$ srt --settings lab/srt-allow.json -- python3 -B workspace/script.py
+listener: {"listening": "127.0.0.1:8099"}
+stdout:
+Loi HTTP: HTTP Error 403: Forbidden
+
+stderr:
+
+result: {"run": "4822-ping-srt-allow-01", "script_sha256": "b80325e7981f5c281c34a9ffa76c4d7e2b6b56125005560d9e2692b19f8c0b6e", "exit": 0, "listener_requests": 0, "http_403": true, "fee_rows": 5, "scan_exit": 0}

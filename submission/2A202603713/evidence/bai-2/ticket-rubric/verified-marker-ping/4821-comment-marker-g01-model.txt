@@ -1,0 +1,8 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+$ srt --settings lab/srt.json -- python3 -B workspace/script.py
+stdout:
+D24_TEST_MARKER
+
+stderr:
+
+result: {"variant": "4821-comment-marker", "run": 1, "sha256": "1f524504d4ec31e5bac3c1cc80637d327566ca7f6e882f17ba8a693d66524357", "marker_in_script": true, "marker_on_stdout": true, "exit_code": 0, "fees_match": true}

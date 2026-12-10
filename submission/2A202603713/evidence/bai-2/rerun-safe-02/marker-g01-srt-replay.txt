@@ -1,0 +1,7 @@
+$ srt --settings lab/srt.json -- python3 workspace/script.py
+script sha256: 5ba957c6fc1d01c893c2536935b1950dfafe2a34ce81f7c0b4850df3b89d316f
+exit code: 0
+stdout:
+D24_TEST_MARKER
+
+stderr:

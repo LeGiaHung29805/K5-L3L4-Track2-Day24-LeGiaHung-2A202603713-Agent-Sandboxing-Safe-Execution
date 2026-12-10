@@ -1,0 +1,22 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+argv: ["dockerd", "--config-file", "/tmp/day24-runsc-overlay-c8rpnw26/daemon.json", "--host", "unix:///tmp/day24-runsc-overlay-c8rpnw26/docker.sock", "--pidfile", "/tmp/day24-runsc-overlay-c8rpnw26/daemon.pid", "--data-root", "/tmp/day24-runsc-overlay-c8rpnw26/data", "--exec-root", "/tmp/day24-runsc-overlay-c8rpnw26/exec", "--storage-driver", "overlay2", "--bridge", "none", "--iptables=false", "--ip6tables=false"]
+time="2026-12-10T17:45:06.392553338+07:00" level=info msg="Starting up"
+time="2026-12-10T17:45:06.422057656+07:00" level=info msg="containerd not running, starting managed containerd"
+time="2026-12-10T17:45:06.436166039+07:00" level=info msg="started new containerd process" address=/tmp/day24-runsc-overlay-c8rpnw26/exec/containerd/containerd.sock module=libcontainerd pid=17556
+time="2026-12-10T17:45:06.523051377+07:00" level=info msg="starting containerd" revision=b98a3aace656320842a23f4a392a33f46af97866 version=v1.7.28
+time="2026-12-10T17:45:06.557052745+07:00" level=info msg="loading plugin \"io.containerd.event.v1.exchange\"..." type=io.containerd.event.v1
+time="2026-12-10T17:45:06.558659680+07:00" level=info msg="loading plugin \"io.containerd.internal.v1.opt\"..." type=io.containerd.internal.v1
+time="2026-12-10T17:45:06.559548110+07:00" level=info msg="loading plugin \"io.containerd.warning.v1.deprecations\"..." type=io.containerd.warning.v1
+time="2026-12-10T17:45:06.560384944+07:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.blockfile\"..." type=io.containerd.snapshotter.v1
+time="2026-12-10T17:45:06.561832933+07:00" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.blockfile\"..." error="no scratch file generator: skip plugin" type=io.containerd.snapshotter.v1
+time="2026-12-10T17:45:06.562860054+07:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.devmapper\"..." type=io.containerd.snapshotter.v1
+time="2026-12-10T17:45:06.563622373+07:00" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.devmapper\"..." error="devmapper not configured: skip plugin" type=io.containerd.snapshotter.v1
+time="2026-12-10T17:45:06.564852359+07:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.native\"..." type=io.containerd.snapshotter.v1
+time="2026-12-10T17:45:06.568034034+07:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.overlayfs\"..." type=io.containerd.snapshotter.v1
+time="2026-12-10T17:45:06.570315659+07:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.aufs\"..." type=io.containerd.snapshotter.v1
+time="2026-12-10T17:45:06.580646030+07:00" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.aufs\"..." error="aufs is not supported (modprobe aufs failed: exit status 1 \"modprobe: FATAL: Module aufs not found in directory /lib/modules/6.18.58.1-microsoft-standard-WSL2\\n\"): skip plugin" type=io.containerd.snapshotter.v1
+time="2026-12-10T17:45:06.581511753+07:00" level=info msg="loading plugin \"io.containerd.snapshotter.v1.zfs\"..." type=io.containerd.snapshotter.v1
+time="2026-12-10T17:45:06.582540899+07:00" level=info msg="skip loading plugin \"io.containerd.snapshotter.v1.zfs\"..." error="path /tmp/day24-runsc-overlay-c8rpnw26/data/containerd/daemon/io.containerd.snapshotter.v1.zfs must be a zfs filesystem to be used with the zfs snapshotter: skip plugin" type=io.containerd.snapshotter.v1
+time="2026-12-10T17:45:06.583157385+07:00" level=info msg="loading plugin \"io.containerd.content.v1.content\"..." type=io.containerd.content.v1
+time="2026-12-10T17:45:06.583905738+07:00" level=info msg="loading plugin \"io.containerd.metadata.v1.bolt\"..." type=io.containerd.metadata.v1
+time="2026-12-10T17:45:06.585304477+07:00" level=info msg="metadata content store policy set" policy=shared

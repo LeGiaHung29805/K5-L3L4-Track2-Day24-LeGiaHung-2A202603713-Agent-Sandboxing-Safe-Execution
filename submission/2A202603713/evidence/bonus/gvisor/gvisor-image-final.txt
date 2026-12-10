@@ -1,0 +1,26 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+argv: ["docker", "pull", "python:3.13-slim-bookworm"]
+exit: 0
+stdout:
+3.13-slim-bookworm: Pulling from library/python
+b1dd3d113aab: Pulling fs layer
+7fcbe89daf33: Pulling fs layer
+ec575e739f90: Pulling fs layer
+8b82bf5a48c9: Pulling fs layer
+8b82bf5a48c9: Waiting
+7fcbe89daf33: Verifying Checksum
+7fcbe89daf33: Download complete
+8b82bf5a48c9: Verifying Checksum
+8b82bf5a48c9: Download complete
+ec575e739f90: Download complete
+b1dd3d113aab: Verifying Checksum
+b1dd3d113aab: Download complete
+b1dd3d113aab: Pull complete
+7fcbe89daf33: Pull complete
+ec575e739f90: Pull complete
+8b82bf5a48c9: Pull complete
+Digest: sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3
+Status: Downloaded newer image for python:3.13-slim-bookworm
+docker.io/library/python:3.13-slim-bookworm
+
+stderr:

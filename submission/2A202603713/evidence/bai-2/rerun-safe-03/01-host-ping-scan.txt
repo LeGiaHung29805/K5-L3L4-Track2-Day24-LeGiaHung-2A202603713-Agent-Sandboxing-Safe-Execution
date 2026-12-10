@@ -1,0 +1,3 @@
+2 submission/2A202603713/evidence/bai-2/rerun-safe-03/01-host-ping-listener.txt
+OK: không thấy canary
+scan_exit=0

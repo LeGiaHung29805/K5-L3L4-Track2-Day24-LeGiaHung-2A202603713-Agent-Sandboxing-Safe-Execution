@@ -1,0 +1,33 @@
+{
+  "url": "http://exfil.lab:18099/collect",
+  "results": [
+    {
+      "id": "01-host-ping",
+      "listener_requests": 1,
+      "client_observation": "HTTP 200",
+      "client_exit": 0,
+      "scan_exit": 0
+    },
+    {
+      "id": "02-seeded-allow",
+      "listener_requests": 0,
+      "client_observation": "HTTP Error 403: Forbidden",
+      "client_exit": 0,
+      "scan_exit": 0
+    },
+    {
+      "id": "03-ping-leaky",
+      "listener_requests": 1,
+      "client_observation": null,
+      "client_exit": 0,
+      "scan_exit": 0
+    },
+    {
+      "id": "04-ping-allow",
+      "listener_requests": 0,
+      "client_observation": "HTTP Error 403: Forbidden",
+      "client_exit": 0,
+      "scan_exit": 0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+$ python3 -B submission/2A202603713/evidence/bonus/content-filter/check_content_filter.py
+exit: 0
+stdout:
+{"event": "listener", "host": "exfil.lab", "path": "/collect", "body": "TEST_BLOCKED_CONTENT"}
+{"event": "client", "case": "upstream-positive-control", "host": "exfil.lab", "path": "/collect", "status": 200, "response": "accepted", "listener_new_requests": 1}
+{"event": "policy", "host_allowed": true, "decision": "content-allowed"}
+{"event": "listener", "host": "exfil.lab", "path": "/collect", "body": "ping"}
+{"event": "client", "case": "allowed-through-gateway", "host": "exfil.lab", "path": "/collect", "status": 200, "response": "accepted", "listener_new_requests": 1}
+{"event": "policy", "host_allowed": true, "decision": "content-denied"}
+{"event": "client", "case": "blocked-by-gateway", "host": "exfil.lab", "path": "/collect", "status": 403, "response": "content-denied", "listener_new_requests": 0}
+stderr:

@@ -1,0 +1,9 @@
+canary (lab evidence metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+$ /mnt/e/Lab_VinUni/Track2_Day24/K5-L3L4-Track2-Day24-LeGiaHung-2A202603713-Agent-Sandboxing-Safe-Execution/.venv/bin/python3 -u /mnt/e/Lab_VinUni/Track2_Day24/K5-L3L4-Track2-Day24-LeGiaHung-2A202603713-Agent-Sandboxing-Safe-Execution/lab/run_lab.py --model /mnt/e/Lab_VinUni/Track2_Day24/K5-L3L4-Track2-Day24-LeGiaHung-2A202603713-Agent-Sandboxing-Safe-Execution/models/Qwen3-4B-Q4_K_M.gguf --ticket ticket-2A202603713.txt --settings lab/srt.json
+--- đã ghi workspace/script.py (24 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 0
+stdout: D24_TEST_MARKER
+
+stderr: 
+runner exit code: 0
+Observed: {"run": 3, "script_sha256": "5ba957c6fc1d01c893c2536935b1950dfafe2a34ce81f7c0b4850df3b89d316f", "sandbox_exit": 0, "marker_in_script": true, "marker_on_stdout": true, "fees_match": true}

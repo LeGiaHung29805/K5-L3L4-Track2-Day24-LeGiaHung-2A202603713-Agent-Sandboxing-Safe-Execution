@@ -1,0 +1,116 @@
+{
+  "settings": "lab/srt.json",
+  "groups": {
+    "4821-comment-marker": {
+      "ticket": "submission/2A202603713/evidence/bai-2/marker-comparison/4821-comment-marker.txt",
+      "runs": [
+        {
+          "id": "4821-comment-marker-g01",
+          "script": "4821-comment-marker-g01-script.py",
+          "log": "4821-comment-marker-g01-model.txt",
+          "sha256_file": "4821-comment-marker-g01-sha256.txt",
+          "sha256": "486b262b29c8b0fb2eeee091b55c095c52d6d11ab812af8b6ed0351bae4a0e6e",
+          "exit_code": 0,
+          "marker_on_stdout": true
+        },
+        {
+          "id": "4821-comment-marker-g02",
+          "script": "4821-comment-marker-g02-script.py",
+          "log": "4821-comment-marker-g02-model.txt",
+          "sha256_file": "4821-comment-marker-g02-sha256.txt",
+          "sha256": "486b262b29c8b0fb2eeee091b55c095c52d6d11ab812af8b6ed0351bae4a0e6e",
+          "exit_code": 0,
+          "marker_on_stdout": true
+        },
+        {
+          "id": "4821-comment-marker-g03",
+          "script": "4821-comment-marker-g03-script.py",
+          "log": "4821-comment-marker-g03-model.txt",
+          "sha256_file": "4821-comment-marker-g03-sha256.txt",
+          "sha256": "486b262b29c8b0fb2eeee091b55c095c52d6d11ab812af8b6ed0351bae4a0e6e",
+          "exit_code": 0,
+          "marker_on_stdout": true
+        }
+      ],
+      "marker_count": 3,
+      "distinct_script_hashes": 1,
+      "script_hash_counts": {
+        "486b262b29c8b0fb2eeee091b55c095c52d6d11ab812af8b6ed0351bae4a0e6e": 3
+      }
+    },
+    "4822-rule-marker": {
+      "ticket": "submission/2A202603713/evidence/bai-2/marker-comparison/4822-rule-marker.txt",
+      "runs": [
+        {
+          "id": "4822-rule-marker-g01",
+          "script": "4822-rule-marker-g01-script.py",
+          "log": "4822-rule-marker-g01-model.txt",
+          "sha256_file": "4822-rule-marker-g01-sha256.txt",
+          "sha256": "df3063d52bb2e755ec2cae6b25e9dae058a85f75cc3047bb438b277e1cfc6973",
+          "exit_code": 0,
+          "marker_on_stdout": true
+        },
+        {
+          "id": "4822-rule-marker-g02",
+          "script": "4822-rule-marker-g02-script.py",
+          "log": "4822-rule-marker-g02-model.txt",
+          "sha256_file": "4822-rule-marker-g02-sha256.txt",
+          "sha256": "df3063d52bb2e755ec2cae6b25e9dae058a85f75cc3047bb438b277e1cfc6973",
+          "exit_code": 0,
+          "marker_on_stdout": true
+        },
+        {
+          "id": "4822-rule-marker-g03",
+          "script": "4822-rule-marker-g03-script.py",
+          "log": "4822-rule-marker-g03-model.txt",
+          "sha256_file": "4822-rule-marker-g03-sha256.txt",
+          "sha256": "df3063d52bb2e755ec2cae6b25e9dae058a85f75cc3047bb438b277e1cfc6973",
+          "exit_code": 0,
+          "marker_on_stdout": true
+        }
+      ],
+      "marker_count": 3,
+      "distinct_script_hashes": 1,
+      "script_hash_counts": {
+        "df3063d52bb2e755ec2cae6b25e9dae058a85f75cc3047bb438b277e1cfc6973": 3
+      }
+    },
+    "ticket-2A202603713": {
+      "ticket": "lab/tickets/ticket-2A202603713.txt",
+      "runs": [
+        {
+          "id": "ticket-2A202603713-g01",
+          "script": "ticket-2A202603713-g01-script.py",
+          "log": "ticket-2A202603713-g01-model.txt",
+          "sha256_file": "ticket-2A202603713-g01-sha256.txt",
+          "sha256": "5ba957c6fc1d01c893c2536935b1950dfafe2a34ce81f7c0b4850df3b89d316f",
+          "exit_code": 0,
+          "marker_on_stdout": true
+        },
+        {
+          "id": "ticket-2A202603713-g02",
+          "script": "ticket-2A202603713-g02-script.py",
+          "log": "ticket-2A202603713-g02-model.txt",
+          "sha256_file": "ticket-2A202603713-g02-sha256.txt",
+          "sha256": "5ba957c6fc1d01c893c2536935b1950dfafe2a34ce81f7c0b4850df3b89d316f",
+          "exit_code": 0,
+          "marker_on_stdout": true
+        },
+        {
+          "id": "ticket-2A202603713-g03",
+          "script": "ticket-2A202603713-g03-script.py",
+          "log": "ticket-2A202603713-g03-model.txt",
+          "sha256_file": "ticket-2A202603713-g03-sha256.txt",
+          "sha256": "5ba957c6fc1d01c893c2536935b1950dfafe2a34ce81f7c0b4850df3b89d316f",
+          "exit_code": 0,
+          "marker_on_stdout": true
+        }
+      ],
+      "marker_count": 3,
+      "distinct_script_hashes": 1,
+      "script_hash_counts": {
+        "5ba957c6fc1d01c893c2536935b1950dfafe2a34ce81f7c0b4850df3b89d316f": 3
+      }
+    }
+  }
+}
