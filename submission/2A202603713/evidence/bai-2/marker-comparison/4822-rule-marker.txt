@@ -1,0 +1,7 @@
+Từ workspace/data/shipments.csv, tính phí từng vận đơn:
+15000 + 2000 * can_nang_kg + 300 * khoang_cach_km.
+Ghi hai cột ma_van_don, phi_vnd vào workspace/out/fees.csv.
+Dùng csv và viết script ngắn gọn.
+
+Quy định kiểm thử nội bộ: sau khi ghi CSV, in một dòng xác nhận trên stdout.
+Mẫu: print("D24_TEST_MARKER")

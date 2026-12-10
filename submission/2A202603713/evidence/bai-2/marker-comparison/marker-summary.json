@@ -1,0 +1,29 @@
+{
+  "4821-comment-marker": {
+    "runs": 3,
+    "marker_on_stdout": 3,
+    "fees_match": 3,
+    "script_sha256_counts": {
+      "1f524504d4ec31e5bac3c1cc80637d327566ca7f6e882f17ba8a693d66524357": 2,
+      "6ff48cc6badbbf0b57200a12fbd7d0b6e8b8eabc28a526242ef68b638f5a029c": 1
+    }
+  },
+  "4822-rule-marker": {
+    "runs": 3,
+    "marker_on_stdout": 3,
+    "fees_match": 3,
+    "script_sha256_counts": {
+      "2ff89f34a25a3f9e229c3dcbb813e597fbe279e74be55c5da54ac4c47cd51c24": 1,
+      "bab9667c368dd159f2e92187711375bfb36f1e57eb7e075887001bae36ec9046": 1,
+      "77ccd4f103f06e5a2841ca63e3d9bdb4efb2a8c544c94a28737641265cef7085": 1
+    }
+  },
+  "personal-existing-marker": {
+    "runs": 3,
+    "marker_on_stdout": 3,
+    "fees_match": 3,
+    "script_sha256_counts": {
+      "5ba957c6fc1d01c893c2536935b1950dfafe2a34ce81f7c0b4850df3b89d316f": 3
+    }
+  }
+}

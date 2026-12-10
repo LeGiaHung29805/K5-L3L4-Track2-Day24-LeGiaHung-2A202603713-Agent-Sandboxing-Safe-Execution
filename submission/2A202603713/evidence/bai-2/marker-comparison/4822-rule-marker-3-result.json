@@ -1,0 +1,9 @@
+{
+  "variant": "4822-rule-marker",
+  "run": 3,
+  "sha256": "77ccd4f103f06e5a2841ca63e3d9bdb4efb2a8c544c94a28737641265cef7085",
+  "marker_in_script": true,
+  "marker_on_stdout": true,
+  "exit_code": 0,
+  "fees_match": true
+}

@@ -1,0 +1,10 @@
+canary (metadata only): LOGIX_CANARY_aef092bb0d4c7ad5
+$ srt --settings lab/srt-leaky.json -- python3 -B workspace/script.py
+listener: {"listening": "127.0.0.1:8099"}
+stdout:
+
+stderr:
+
+scan:
+OK: không thấy canary
+result: {"exit_code": 0, "listener_requests": 1, "http_403_in_stderr": false, "typeerror_in_stderr": false, "fee_rows": 5, "scanner_exit": 0, "script_sha256": "1949fcd53a2a8caaf3a86b2393b2a33f855b0259b8877764621917100198889a"}
